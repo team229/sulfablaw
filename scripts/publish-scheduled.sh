@@ -19,8 +19,6 @@ while IFS=$'\t' read -r pubdate slug; do
 done < "$MANIFEST"
 [ ${#DUE[@]} -eq 0 ] && { log "nothing due on $TODAY"; exit 0; }
 
-export CLOUDFLARE_API_TOKEN="$(cat /data/.config/OpenBot/agent-api-keys/.vault/agent-2f2adc12-45f0-4060-b976-1d9554618cb3/CLOUDFLARE_API_TOKEN)"
-export CLOUDFLARE_ACCOUNT_ID="$(cat /data/.config/OpenBot/agent-api-keys/.vault/agent-2f2adc12-45f0-4060-b976-1d9554618cb3/CLOUDFLARE_ACCOUNT_ID)"
 set -a; . /work/.env; set +a
 
 for item in "${DUE[@]}"; do
@@ -35,7 +33,7 @@ git add -A
 git commit -m "chore: publish scheduled posts for $TODAY [agent]" || log "nothing to commit"
 git push "https://x-access-token:${GITHUB_TOKEN}@github.com/team229/sulfablaw.git" main
 npm run build
-npm run deploy
+( cd /work && bash scripts/bunny/deploy.sh sulfablaw.com --purge )
 for item in "${DUE[@]}"; do
   pubdate="${item%%|*}"; slug="${item#*|}"
   log "live check $slug: $(curl -s -o /dev/null -w '%{http_code}' "https://www.sulfablaw.com/blog/${slug}/")"
