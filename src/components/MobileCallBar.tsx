@@ -14,7 +14,7 @@ export default function MobileCallBar() {
           Call the Office
         </a>
         <a
-          href="/contact-us"
+          href="/contact-us/"
           className="flex items-center justify-center gap-2 border border-brand-950 bg-brand-800 px-3 py-3 text-[10.5px] font-bold tracking-[0.1em] text-white uppercase transition hover:bg-brand-900"
         >
           Free Consultation

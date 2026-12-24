@@ -42,70 +42,70 @@ export interface NavLink {
 export const practiceLinks: NavLink[] = [
   {
     label: 'Deportation Defense',
-    href: '/immigration-law-service/deportation-defense-lawyer',
+    href: '/immigration-law-service/deportation-defense-lawyer/',
   },
-  { label: 'Asylum', href: '/immigration-law-service/asylum-lawyer' },
+  { label: 'Asylum', href: '/immigration-law-service/asylum-lawyer/' },
   {
     label: 'Immigration Detention',
-    href: '/immigration-law-service/immigration-detention-lawyer',
+    href: '/immigration-law-service/immigration-detention-lawyer/',
   },
   {
     label: 'Bond Hearings',
-    href: '/immigration-law-service/immigration-bond-hearings',
+    href: '/immigration-law-service/immigration-bond-hearings/',
   },
   {
     label: 'Habeas Corpus',
-    href: '/immigration-law-service/hebeas-corpus-lawyer',
+    href: '/immigration-law-service/hebeas-corpus-lawyer/',
   },
   {
     label: 'Federal Litigation',
-    href: '/immigration-law-service/federal-immigration-litigation',
+    href: '/immigration-law-service/federal-immigration-litigation/',
   },
   {
     label: 'Immigration Appeals',
-    href: '/immigration-law-service/immigration-appeals-lawyer',
+    href: '/immigration-law-service/immigration-appeals-lawyer/',
   },
   {
     label: 'Green Cards & Waivers',
-    href: '/immigration-law-service/green-card-application-and-waiver',
+    href: '/immigration-law-service/green-card-application-and-waiver/',
   },
   {
     label: 'Citizenship & Naturalization',
-    href: '/immigration-law-service/citizenship-and-naturalization',
+    href: '/immigration-law-service/citizenship-and-naturalization/',
   },
 ];
 
 export const locationLinks: NavLink[] = [
-  { label: 'Daly City', href: '/service-areas/immigration-lawyer-daly-city' },
-  { label: 'Alameda', href: '/service-areas/immigration-lawyer-alameda' },
+  { label: 'Daly City', href: '/service-areas/immigration-lawyer-daly-city/' },
+  { label: 'Alameda', href: '/service-areas/immigration-lawyer-alameda/' },
   {
     label: 'South San Francisco',
-    href: '/service-areas/immigration-lawyer-south-san-francisco',
+    href: '/service-areas/immigration-lawyer-south-san-francisco/',
   },
   {
     label: 'South Berkeley',
-    href: '/service-areas/immigration-lawyer-south-berkeley',
+    href: '/service-areas/immigration-lawyer-south-berkeley/',
   },
-  { label: 'San Bruno', href: '/service-areas/immigration-lawyer-san-bruno' },
-  { label: 'San Mateo', href: '/service-areas/immigration-lawyer-san-mateo' },
-  { label: 'Richmond', href: '/service-areas/immigration-lawyer-richmond' },
+  { label: 'San Bruno', href: '/service-areas/immigration-lawyer-san-bruno/' },
+  { label: 'San Mateo', href: '/service-areas/immigration-lawyer-san-mateo/' },
+  { label: 'Richmond', href: '/service-areas/immigration-lawyer-richmond/' },
 ];
 
 export const navLinks: NavLink[] = [
   { label: 'Home', href: '/' },
-  { label: 'About', href: '/about-us' },
-  { label: 'Our Team', href: '/our-team' },
+  { label: 'About', href: '/about-us/' },
+  { label: 'Our Team', href: '/our-team/' },
   {
     label: 'Practice Areas',
-    href: '/immigration-law-services',
+    href: '/immigration-law-services/',
     children: practiceLinks,
   },
   {
     label: 'Service Areas',
-    href: '/service-areas',
+    href: '/service-areas/',
     children: locationLinks,
   },
-  { label: 'Contact', href: '/contact-us' },
+  { label: 'Contact', href: '/contact-us/' },
 ];
 
 export const profileLinks = [
@@ -152,42 +152,42 @@ export const practiceAreas: PracticeArea[] = [
     title: 'Deportation and Removal Defense Attorney',
     body: 'If you have a Notice to Appear, your case is in immigration court and the stakes are high. As a removal defense attorney, we look for every available defense, from asylum and withholding to cancellation of removal and procedural challenges. Early review often changes which options are still open.',
     cta: 'Removal Defense Details',
-    href: '/immigration-law-service/deportation-defense-lawyer',
+    href: '/immigration-law-service/deportation-defense-lawyer/',
   },
   {
     icon: 'globe',
     title: 'Asylum Lawyer',
     body: 'Asylum claims turn on credible evidence and a clear, consistent account. We help clients organize their story, gather country-condition documentation and prepare for the interview or hearing. Deadlines apply, so it helps to speak with an asylum attorney soon after arrival.',
     cta: 'Asylum Details',
-    href: '/immigration-law-service/asylum-lawyer',
+    href: '/immigration-law-service/asylum-lawyer/',
   },
   {
     icon: 'unlock',
     title: 'Immigration Detention and Bond Hearing Attorney',
     body: 'When a loved one is detained, the first questions are always the same: where are they, and how do we get them out? We handle bond hearing requests and challenge unlawful immigration detention when the government has no valid basis to keep someone held.',
     cta: 'Bond Hearing Details',
-    href: '/immigration-law-service/immigration-detention-lawyer',
+    href: '/immigration-law-service/immigration-detention-lawyer/',
   },
   {
     icon: 'gavel',
     title: 'Immigration Habeas Corpus Attorney',
     body: 'A habeas corpus petition asks a federal judge to review whether a person’s detention is lawful. We file these petitions, along with emergency motions for a temporary restraining order when time is short. Due process rights are at the center of this work.',
     cta: 'Habeas Corpus Details',
-    href: '/immigration-law-service/hebeas-corpus-lawyer',
+    href: '/immigration-law-service/hebeas-corpus-lawyer/',
   },
   {
     icon: 'users',
     title: 'Family-Based Immigration Attorney',
     body: 'Spousal, parent and child petitions look simple until a missing document or an old issue delays them. We prepare green card and family petitions carefully, so a USCIS lawyer is not needed later to repair avoidable errors.',
     cta: 'Family Immigration Details',
-    href: '/immigration-law-service/green-card-application-and-waiver',
+    href: '/immigration-law-service/green-card-application-and-waiver/',
   },
   {
     icon: 'landmark',
     title: 'Federal Immigration Litigation and Appeals',
     body: 'When an agency decision is unlawful or unreasonably delayed, federal court may be the answer. We also handle immigration appeals and federal court immigration litigation, including cases where USCIS action has stalled.',
     cta: 'Federal Litigation Details',
-    href: '/immigration-law-service/federal-immigration-litigation',
+    href: '/immigration-law-service/federal-immigration-litigation/',
   },
 ];
 
@@ -250,32 +250,32 @@ export interface LocationArea {
 export const locations: LocationArea[] = [
   {
     city: 'San Francisco',
-    href: '/service-areas',
+    href: '/service-areas/',
     body: 'Clients from the Mission, SoMa, the Richmond and Sunset districts and Chinatown, among other neighborhoods.',
   },
   {
     city: 'Daly City',
-    href: '/service-areas/immigration-lawyer-daly-city',
+    href: '/service-areas/immigration-lawyer-daly-city/',
     body: 'Families in Serramonte, Westlake and the surrounding blocks, including many with family-based petitions.',
   },
   {
     city: 'South San Francisco and San Bruno',
-    href: '/service-areas/immigration-lawyer-south-san-francisco',
+    href: '/service-areas/immigration-lawyer-south-san-francisco/',
     body: 'Workers and families near downtown South San Francisco and the Crestmoor and downtown San Bruno areas.',
   },
   {
     city: 'San Mateo',
-    href: '/service-areas/immigration-lawyer-san-mateo',
+    href: '/service-areas/immigration-lawyer-san-mateo/',
     body: 'Residents of downtown San Mateo and Hayward Park who need help with USCIS filings or hearings.',
   },
   {
     city: 'Oakland and Alameda',
-    href: '/service-areas/immigration-lawyer-alameda',
+    href: '/service-areas/immigration-lawyer-alameda/',
     body: 'Fruitvale, Chinatown and Park Street communities, including families facing detention or re-detention.',
   },
   {
     city: 'Berkeley and Richmond',
-    href: '/service-areas/immigration-lawyer-south-berkeley',
+    href: '/service-areas/immigration-lawyer-south-berkeley/',
     body: 'Students, workers and families in South Berkeley, Point Richmond and the Iron Triangle.',
   },
 ];

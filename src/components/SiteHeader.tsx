@@ -4,7 +4,7 @@ import logo from '../assets/images/logo.jpg';
 
 const topLinks = [
   { label: 'Federal Dockets', href: '/#results' },
-  { label: 'Client Portal', href: '/contact-us' },
+  { label: 'Client Portal', href: '/contact-us/' },
 ];
 
 interface Props {
@@ -263,7 +263,7 @@ export default function SiteHeader({ path = '/' }: Props) {
             </a>
 
             <a
-              href="/contact-us"
+              href="/contact-us/"
               className="hidden shrink-0 items-center gap-2 border border-brand-950 bg-brand-800 px-4 py-3 font-display text-[10px] font-bold tracking-[0.1em] whitespace-nowrap text-white uppercase shadow-sm transition hover:bg-brand-900 md:inline-flex"
             >
               Free Consultation
@@ -405,7 +405,7 @@ export default function SiteHeader({ path = '/' }: Props) {
               {firm.hoursNote}
             </p>
             <a
-              href="/contact-us"
+              href="/contact-us/"
               className="flex w-full items-center justify-center border border-brand-950 bg-brand-800 px-5 py-3.5 font-display text-[11px] font-bold tracking-[0.12em] text-white uppercase transition hover:bg-brand-900"
             >
               Request a Free Consultation

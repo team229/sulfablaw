@@ -35,13 +35,13 @@ const heroImage = await getImage({
 });
 
 const categoryMeta = {
-  practice: { label: 'Practice Areas', href: '/immigration-law-services' },
-  location: { label: 'Service Areas', href: '/service-areas' },
-  firm: { label: 'The Firm', href: '/about-us' },
+  practice: { label: 'Practice Areas', href: '/immigration-law-services/' },
+  location: { label: 'Service Areas', href: '/service-areas/' },
+  firm: { label: 'The Firm', href: '/about-us/' },
 } as const;
 
 const category = categoryMeta[data.category];
-const pagePath = `/${page.id}`;
+const pagePath = `/${page.id}/`;
 const url = new URL(pagePath, Astro.site);
 const idPrefix = `page-${page.id.replace(/[^a-z0-9]+/gi, '-').toLowerCase()}`;
 
@@ -208,10 +208,10 @@ const breadcrumbSchema = {
                   <a
                     href={
                       data.category === 'practice'
-                        ? '/immigration-law-services'
+                        ? '/immigration-law-services/'
                         : data.category === 'location'
-                          ? '/service-areas'
-                          : '/about-us'
+                          ? '/service-areas/'
+                          : '/about-us/'
                     }
                     class="link-arrow hidden sm:inline-flex"
                   >
@@ -223,7 +223,7 @@ const breadcrumbSchema = {
                 <div class="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
                   {related.map((entry) => (
                     <a
-                      href={`/${entry.id}`}
+                      href={`/${entry.id}/`}
                       class="group border border-stone-200 bg-stone-50 p-4 transition duration-300 hover:border-brand-800 hover:bg-white hover:shadow-card"
                     >
                       <span class="text-[9px] font-semibold tracking-[0.14em] text-brand-800 uppercase">
@@ -294,7 +294,7 @@ const breadcrumbSchema = {
                 <br />
                 {firm.hoursNote}
               </p>
-              <a href="/contact-us" class="btn-primary mt-4 w-full text-[10px]">
+              <a href="/contact-us/" class="btn-primary mt-4 w-full text-[10px]">
                 Request a Consultation
               </a>
             </div>
@@ -330,7 +330,7 @@ const breadcrumbSchema = {
           </p>
         </div>
         <div class="flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-          <a href="/contact-us" class="btn-primary">Request a Consultation</a>
+          <a href="/contact-us/" class="btn-primary">Request a Consultation</a>
           <a href={firm.phoneHref} class="btn-secondary">
             <Icon name="phone" class="size-4 text-brand-800" />
             {firm.phoneDisplay}
