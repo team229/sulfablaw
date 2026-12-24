@@ -162,7 +162,7 @@ USCIS sets a government filing fee, and it can change, so check the current amou
 
 #### 3. How long does naturalization take?
 
-Processing times vary by USCIS field office and over time. USCIS publishes estimated processing times online, and I can tell you what to expect for your case.
+Processing times vary by USCIS field office and over time. USCIS publishes estimated processing times online, and I can tell you what to expect for your case. If your case is already past the posted time, read our guide to [what actually moves a stuck USCIS case](/blog/uscis-immigration-case-delay/).
 
 #### 4. What happens if I fail the English or civics test?
 

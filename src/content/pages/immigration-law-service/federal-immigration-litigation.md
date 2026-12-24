@@ -34,7 +34,7 @@ That last point is important. Federal litigation is a tool for specific problems
 
 ### Mandamus and APA Lawsuits for Unreasonable Delay
 
-Many people call us because their case has stalled. Adjustment of status, naturalization, family petitions, work permits, and asylum interviews can all linger far beyond normal processing times.
+Many people call us because their case has stalled. Adjustment of status, naturalization, family petitions, work permits, and asylum interviews can all linger far beyond normal processing times. Before going to court, many stalled cases first need the escalation steps in our guide to [what actually moves a stuck USCIS case](/blog/uscis-immigration-case-delay/).
 
 An immigration mandamus lawyer can file suit asking a federal court to compel the agency to do what it's legally required to do. These cases typically rely on the mandamus statute, 28 U.S.C. § 1361, and the Administrative Procedure Act, which allows courts to compel agency action that has been unlawfully withheld or unreasonably delayed.
 
